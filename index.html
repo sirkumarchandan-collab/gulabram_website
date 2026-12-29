@@ -1,114 +1,103 @@
-<!DOCTYPE html>
-<html lang="hi">
+<!doctype html>
+<html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Gulabram's Premium Quality Snacks by M/S Maa Sonmer Savory Snacks Enterprises, Birhu, Khunti, Jharkhand.">
-<meta name="keywords" content="Gulabram's, Gulabram Chakli, Chakri, Namkeen, Snacks, Khunti, Jharkhand">
-<meta name="theme-color" content="#8b1e24">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Gulabram's Premium Quality Snacks by Maa Sonmer Savory Snacks Enterprises, Birhu, Khunti, Jharkhand.">
+<meta name="keywords" content="Gulabram's, snacks, chakli, namkeen, Khunti, Jharkhand">
+<meta name="theme-color" content="#7b171b">
 <title>Gulabram's | Premium Quality Snacks</title>
 <style>
-:root{--forest:#8b1e24;--green:#b52d32;--deep:#501216;--gold:#d7b65b;--cream:#fffaf0;--paper:#f7f4e9;--ink:#26352c;--muted:#6b766e}
-*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:85px}body{margin:0;font-family:Arial,"Noto Sans Devanagari",sans-serif;color:var(--ink);background:#fff}a{color:inherit}
-.topbar{background:var(--deep);color:#f4e6b5;text-align:center;padding:8px 16px;font-size:12px;letter-spacing:.5px}
-header{position:sticky;top:0;z-index:20;background:#fffdf7;border-bottom:1px solid #e8e0c9;box-shadow:0 5px 18px #50121610;padding:13px 6%;display:flex;align-items:center;justify-content:space-between;gap:20px}
-.brand-wrap{display:flex;align-items:center;gap:14px;min-width:0}.brand-name{font-size:clamp(26px,3.3vw,38px);font-weight:900;letter-spacing:-1.5px;color:var(--forest);line-height:1}.company-name{font-size:11px;font-weight:700;letter-spacing:.7px;color:#6b5930;margin-top:7px;line-height:1.35}
-.logo{width:58px;height:58px;flex:0 0 58px;border:2px solid var(--gold);border-radius:50%;display:grid;place-items:center;background:var(--forest);color:#f6df91;font-weight:900;font-size:16px;box-shadow:inset 0 0 0 4px #ffffff20}
-nav{display:flex;align-items:center;gap:22px}nav a{text-decoration:none;color:var(--forest);font-weight:700;font-size:13px}nav a:hover{color:#b18426}
-.hero{position:relative;overflow:hidden;background:linear-gradient(120deg,#65181d 0%,#9c252b 62%,#bd4b43 100%);color:white;padding:72px 7%;display:grid;grid-template-columns:1.1fr .9fr;gap:42px;align-items:center}
-.hero:after{content:"";position:absolute;width:430px;height:430px;border:1px solid #ffffff18;border-radius:50%;right:-150px;top:-200px;box-shadow:0 0 0 35px #ffffff08,0 0 0 75px #ffffff06}
-.eyebrow{color:#f0d98d;text-transform:uppercase;letter-spacing:3px;font-size:12px;font-weight:800}.hero h1{font-size:clamp(39px,5.5vw,66px);line-height:1.05;margin:15px 0}.hero h1 span{color:#f1d783}.hero p{font-size:17px;line-height:1.8;color:#e8eee8;max-width:580px}.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:25px}
-.btn{display:inline-flex;align-items:center;justify-content:center;text-decoration:none;padding:13px 21px;border-radius:30px;font-weight:800;font-size:14px;transition:.2s}.btn-gold{background:var(--gold);color:#5a171c}.btn-outline{border:1px solid #ffffff9c;color:#fff}.btn:hover{transform:translateY(-2px);filter:brightness(1.05)}
-.hero-visual{min-height:300px;border:1px solid #e4c875;border-radius:28px;background:radial-gradient(ellipse at 50% 58%,#f9e8b8 0 8%,#d8a653 9% 17%,#8d4d24 18% 20%,transparent 21%),radial-gradient(ellipse at 50% 55%,#f6d991 0 27%,#b87936 28% 42%,transparent 43%),linear-gradient(145deg,#f5e4b8,#b8793e);display:flex;align-items:end;justify-content:center;padding:25px;text-align:center;color:#3c2b19;font-weight:900;font-size:20px;box-shadow:0 24px 45px #3a0d113d;position:relative;z-index:1}
-.trust{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:#e8dfc9}.trust div{background:var(--cream);padding:19px 12px;text-align:center;color:var(--forest);font-weight:800;font-size:14px}.trust span{display:block;font-size:11px;color:var(--muted);font-weight:500;margin-top:5px}
-section{padding:65px 7%}.section-head{text-align:center;margin:0 auto 34px}.section-head h2{color:var(--forest);font-size:clamp(27px,3vw,36px);margin:0 0 9px}.section-head p{color:var(--muted);margin:0;line-height:1.6}
-.product-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:18px}.product-card{border:1px solid #eee7d8;border-radius:18px;overflow:hidden;background:#fff;box-shadow:0 8px 24px #5a171c0b;transition:transform .2s,box-shadow .2s}.product-card:hover{transform:translateY(-5px);box-shadow:0 15px 30px #5a171c16}
-.product-art{height:142px;display:grid;place-items:center;background:linear-gradient(145deg,#fff1cd,#dfbd76);font-size:57px}.product-info{padding:16px}.product-info h3{font-size:16px;color:var(--forest);margin:0 0 7px}.product-info p{font-size:12px;color:var(--muted);line-height:1.5;margin:0 0 12px}.small-link{color:#946d19;font-size:12px;font-weight:800;text-decoration:none}
-.story{background:var(--paper)}.story-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:stretch}.story-card{background:#fff;border:1px solid #eee4cd;border-radius:20px;padding:28px}.story-card h3{color:var(--forest);margin:0 0 12px;font-size:21px}.story-card p{color:#59675e;line-height:1.8;margin:0}.visual-placeholder{min-height:185px;border-radius:16px;background:linear-gradient(135deg,#dce8d8,#f4e4b9);display:grid;place-items:center;text-align:center;color:var(--forest);font-weight:800;padding:20px;font-size:17px}.visual-placeholder span{display:block;font-size:46px;margin-bottom:10px}
-.contact{background:var(--forest);color:#fff;text-align:center}.contact .section-head h2{color:#fff}.contact .section-head p{color:#e0e9df}.contact-card{max-width:720px;margin:auto;border:1px solid #ffffff35;border-radius:20px;padding:28px;background:#ffffff0a;line-height:1.9}.contact-card strong{color:#f0d98d}.social-links{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-top:22px}.social-links a{display:inline-flex;align-items:center;gap:7px;border:1px solid #f0d98d88;border-radius:24px;padding:10px 16px;color:#fff;text-decoration:none;font-weight:800;font-size:13px}.social-links a:hover{background:#ffffff18}.contact-actions{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-top:18px}
-footer{background:var(--deep);color:#d9e4d9;text-align:center;padding:24px 6%;font-size:12px;line-height:1.8}.footer-brand{font-weight:900;color:#f0d98d;font-size:17px}
-.wa-float{position:fixed;right:18px;bottom:18px;z-index:30;background:#a5282e;color:#fff;text-decoration:none;border-radius:30px;padding:14px 19px;font-weight:900;box-shadow:0 6px 20px #0003}
-@media(max-width:1000px){.product-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.hero{padding:58px 6%}}
-@media(max-width:700px){header{padding:12px 5%;align-items:flex-start}.brand-name{font-size:28px}.company-name{font-size:9px;max-width:230px}.logo{width:48px;height:48px;flex-basis:48px}nav{width:100%;justify-content:space-between;gap:8px;flex-wrap:wrap}nav a{font-size:12px}.hero{grid-template-columns:1fr;padding:48px 6%;gap:28px}.hero-visual{min-height:220px}.trust{grid-template-columns:1fr}.trust div{padding:14px}section{padding:48px 6%}.product-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.product-art{height:115px;font-size:47px}.product-info{padding:13px}.product-info h3{font-size:14px}.story-grid{grid-template-columns:1fr}.contact-card{padding:20px}}
-@media(max-width:370px){.brand-name{font-size:24px}.company-name{font-size:8px}.product-grid{grid-template-columns:1fr 1fr}}
+:root{--maroon:#7b171b;--deep:#3d0d10;--red:#a3262b;--gold:#d9b45a;--cream:#fff8e7;--paper:#f8f3e8;--ink:#2b2925;--muted:#746e65;--line:#eadfca}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;color:var(--ink);background:#fff;font-family:Inter,Arial,sans-serif}a{color:inherit}.announcement{padding:9px 5%;background:var(--deep);color:#f6e8bf;text-align:center;font-size:11px;letter-spacing:1.5px;text-transform:uppercase}
+header{position:sticky;top:0;z-index:10;display:flex;align-items:center;justify-content:space-between;gap:24px;padding:14px 6%;background:#fffdf8;border-bottom:1px solid var(--line);box-shadow:0 5px 22px #3d0d100b}.brand{display:flex;align-items:center;gap:13px;min-width:0}.brand img{width:65px;height:65px;object-fit:contain;border-radius:50%}.wordmark{font-family:Georgia,serif;font-size:32px;font-weight:bold;color:var(--maroon);line-height:1}.subbrand{margin-top:5px;color:#725a2c;font-size:9px;letter-spacing:1px;font-weight:800;max-width:270px;line-height:1.4}nav{display:flex;gap:24px;align-items:center}nav a{text-decoration:none;color:var(--maroon);font-size:12px;font-weight:800}nav a:hover{color:#b17d19}.nav-cta,.button{display:inline-flex;align-items:center;justify-content:center;border-radius:3px;padding:13px 19px;text-decoration:none;font-size:12px;font-weight:800;letter-spacing:.5px}.nav-cta,.gold{background:var(--gold);color:var(--deep)}.outline{border:1px solid #ffffffa8;color:white}
+.hero{min-height:590px;display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:55px;padding:75px 8%;color:white;background:linear-gradient(115deg,#3d0d10 0%,#74171c 62%,#96252a 100%);position:relative;overflow:hidden}.hero:before{content:"";position:absolute;width:530px;height:530px;border:1px solid #ffffff19;border-radius:50%;right:-170px;top:-250px;box-shadow:0 0 0 45px #ffffff08,0 0 0 95px #ffffff06}.kicker{color:var(--gold);font-size:11px;letter-spacing:3px;text-transform:uppercase;font-weight:800}.hero h1{font-family:Georgia,serif;font-size:clamp(42px,5.6vw,72px);line-height:1.03;font-weight:500;margin:18px 0}.hero h1 em{font-style:normal;color:#f0d78e}.hero p{max-width:590px;color:#f1e8dc;line-height:1.85;font-size:16px}.owner-line{display:inline-block;margin-top:14px;padding:10px 0;border-top:1px solid #d9b45a70;color:#f4dfaa;font-size:13px;letter-spacing:.4px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:25px}.hero-mark{position:relative;z-index:1;padding:30px;border:1px solid #d9b45a;border-radius:4px;background:#fff8e8;text-align:center;box-shadow:0 22px 55px #21070965}.hero-mark img{display:block;width:min(100%,360px);height:330px;object-fit:contain;margin:auto}.hero-mark p{margin:12px 0 0;color:var(--maroon);font-family:Georgia,serif;font-size:20px;font-weight:bold}
+.qualities{display:grid;grid-template-columns:repeat(3,1fr);border-bottom:1px solid var(--line);background:var(--cream)}.quality{padding:22px 15px;text-align:center;border-right:1px solid var(--line);color:var(--maroon);font:700 14px Georgia,serif}.quality:last-child{border:0}.quality small{display:block;margin-top:6px;color:var(--muted);font:12px Arial,sans-serif}
+section{padding:76px 7%}.section-heading{text-align:center;max-width:720px;margin:0 auto 38px}.eyebrow{font-size:10px;letter-spacing:2.5px;text-transform:uppercase;color:#9a762d;font-weight:900}.section-heading h2{margin:10px 0;color:var(--maroon);font:500 clamp(30px,3.5vw,43px) Georgia,serif}.section-heading p{color:var(--muted);line-height:1.7;margin:0}
+.products{background:#fff}.product-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:18px}.product{border:1px solid var(--line);background:#fff;border-radius:3px;overflow:hidden;transition:.2s}.product:hover{transform:translateY(-4px);box-shadow:0 12px 25px #42101312}.product .photo{height:160px;background:var(--paper);display:grid;place-items:center;color:#8b7a5b;font-size:12px;letter-spacing:1px;text-transform:uppercase}.product .photo img{width:100%;height:100%;object-fit:cover}.product-info{padding:15px}.product h3{margin:0 0 7px;color:var(--maroon);font: bold 17px Georgia,serif}.product p{margin:0 0 13px;color:var(--muted);font-size:12px;line-height:1.6}.product a{color:#8b641b;font-size:11px;font-weight:900;text-decoration:none;text-transform:uppercase;letter-spacing:.5px}
+.about{background:var(--paper)}.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:25px}.panel{background:#fff;padding:28px;border:1px solid var(--line)}.panel h3{color:var(--maroon);font:500 24px Georgia,serif;margin:0 0 12px}.panel p{color:#625c54;line-height:1.8;font-size:14px;margin:0}.owner{display:flex;gap:22px;align-items:center}.owner-photo{width:125px;height:145px;object-fit:cover;border:3px solid var(--gold);background:var(--paper)}.owner strong{display:block;color:var(--maroon);font: bold 20px Georgia,serif;margin:6px 0}.owner .role{font-size:11px;text-transform:uppercase;letter-spacing:1.3px;color:#9b772e;font-weight:900}
+.profile{background:#fff}.profile-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.profile-tile{min-height:190px;background:var(--paper);border:1px solid var(--line);overflow:hidden}.profile-tile img{width:100%;height:230px;object-fit:cover;display:block}.profile-tile figcaption{padding:12px 14px;color:var(--maroon);font: bold 15px Georgia,serif}
+.contact{background:var(--maroon);color:#fff}.contact .section-heading h2{color:#fff}.contact .section-heading p{color:#f0ded2}.contact-box{max-width:850px;margin:auto;text-align:center;border:1px solid #d9b45a85;padding:32px;background:#ffffff08}.contact-box h3{font:500 23px Georgia,serif;color:var(--gold);margin:0 0 12px}.contact-box p{line-height:1.9;color:#f4e9e0;margin:4px}.contact-box a{color:#f3d98d}.social{display:flex;justify-content:center;gap:11px;flex-wrap:wrap;margin-top:23px}.social a{border:1px solid #d9b45a;padding:10px 17px;border-radius:2px;text-decoration:none;color:#fff;font-size:12px;font-weight:800}.social a:hover{background:#ffffff17}.contact-actions{display:flex;justify-content:center;gap:12px;margin-top:24px;flex-wrap:wrap}
+footer{background:var(--deep);color:#e9dabb;padding:26px 6%;text-align:center;font-size:11px;line-height:2}footer strong{display:block;color:var(--gold);font: bold 24px Georgia,serif}.whatsapp{position:fixed;right:18px;bottom:18px;z-index:12;background:#2c6d48;color:white;padding:14px 17px;border-radius:3px;text-decoration:none;font-weight:900;font-size:12px;box-shadow:0 8px 22px #0003}
+@media(max-width:1000px){.product-grid{grid-template-columns:repeat(3,1fr)}.hero{padding:60px 6%;gap:30px}}
+@media(max-width:700px){header{display:block;padding:12px 5%}.brand img{width:52px;height:52px}.wordmark{font-size:27px}nav{display:flex;justify-content:space-between;gap:8px;margin-top:14px;flex-wrap:wrap}nav a{font-size:11px}.nav-cta{display:none}.hero{grid-template-columns:1fr;padding:50px 6%;min-height:auto}.hero-mark img{height:230px}.qualities{grid-template-columns:1fr}.quality{border-right:0;border-bottom:1px solid var(--line)}section{padding:55px 6%}.product-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}.product .photo{height:125px}.product-info{padding:12px}.product h3{font-size:15px}.about-grid,.profile-grid{grid-template-columns:1fr}.owner{align-items:flex-start}.owner-photo{width:100px;height:120px;flex:0 0 100px}.profile-tile img{height:220px}.contact-box{padding:23px 15px}}
 </style>
 </head>
 <body>
-<div class="topbar">M/S MAA SONMER SAVORY SNACKS ENTERPRISES · BIRHU, KHUNTI, JHARKHAND</div>
+<div class="announcement">Maa Sonmer Savory Snacks Enterprises · Birhu, Khunti, Jharkhand</div>
 <header>
-  <div class="brand-wrap">
-    <div>
-      <div class="brand-name">gulabram's</div>
-      <div class="company-name">M/S MAA SONMER SAVORY SNACKS ENTERPRISES</div>
-    </div>
-  </div>
-  <div class="logo" aria-label="Company logo">MS</div>
-  <nav aria-label="Main navigation">
-    <a href="#home">होम</a><a href="#products">प्रोडक्ट्स</a><a href="#about">हमारे बारे में</a><a href="#contact">संपर्क</a>
-  </nav>
+ <div class="brand">
+  <img src="assets/gulabram-logo.png" alt="Gulabram's official logo">
+  <div><div class="wordmark">Gulabram's</div><div class="subbrand">PREMIUM QUALITY SNACKS · MAA SONMER SAVORY SNACKS ENTERPRISES</div></div>
+ </div>
+ <nav aria-label="Main navigation">
+  <a href="#home">Home</a><a href="#products">Products</a><a href="#about">About Us</a><a href="#profile">Business Profile</a><a href="#contact">Contact</a>
+ </nav>
+ <a class="nav-cta" href="https://wa.me/917889670104">Enquire Now</a>
 </header>
 <main>
 <section class="hero" id="home">
-  <div>
-    <div class="eyebrow">स्वाद • गुणवत्ता • अपनापन</div>
-    <h1>हर बाइट में<br><span>कुरकुरेपन</span> का मज़ा!</h1>
-    <p><strong>gulabram's Premium Quality Snacks</strong> — आपके लिए स्वादिष्ट भारतीय स्नैक्स। हमारी चकली और नमकीन की जानकारी लें और ऑर्डर के लिए सीधे हमसे जुड़ें।</p>
-    <div class="hero-actions">
-      <a class="btn btn-gold" href="https://wa.me/917889670104?text=Namaste%20Gulabram%27s%2C%20mujhe%20snacks%20ki%20jaankari%20chahiye." target="_blank" rel="noopener">WhatsApp पर संपर्क करें</a>
-      <a class="btn btn-outline" href="#products">हमारे प्रोडक्ट देखें</a>
-    </div>
-  </div>
-  <div class="hero-visual">gulabram's<br>Premium Quality Snacks</div>
+ <div>
+  <div class="kicker">Traditional Indian Snacks · Made with Care</div>
+  <h1>A Taste Worth<br><em>Sharing.</em></h1>
+  <p>Discover the savoury side of India with Gulabram's Premium Quality Snacks. Explore our range of traditional favourites and get in touch for product and order enquiries.</p>
+  <div class="owner-line">M/S Maa Sonmer Savory Snacks Enterprises<br><strong>Proprietor: Bindu Devi</strong></div>
+  <div class="actions"><a class="button gold" href="#products">Explore Our Products</a><a class="button outline" href="https://wa.me/917889670104">Contact on WhatsApp</a></div>
+ </div>
+ <div class="hero-mark"><img src="assets/gulabram-logo.png" alt="Gulabram's Premium Quality Snacks logo"><p>Premium Quality Snacks</p></div>
 </section>
-<div class="trust">
-  <div>गुणवत्ता पर ध्यान<span>हर उत्पाद में बेहतर स्वाद का प्रयास</span></div>
-  <div>भारतीय स्नैक्स<span>परंपरागत स्वाद से प्रेरित</span></div>
-  <div>सीधा संपर्क<span>ऑर्डर और जानकारी WhatsApp पर</span></div>
+<div class="qualities">
+ <div class="quality">A Variety of Snacks<small>Traditional favourites and savoury treats</small></div>
+ <div class="quality">A Focus on Quality<small>Care in every step of our work</small></div>
+ <div class="quality">Direct Enquiries<small>Speak with us about products and orders</small></div>
 </div>
-<section id="products">
-  <div class="section-head"><h2>हमारे प्रोडक्ट्स</h2><p>gulabram's के स्वादिष्ट स्नैक्स की रेंज</p></div>
-  <div class="product-grid">
-    <article class="product-card"><div class="product-art">🥨</div><div class="product-info"><h3>चकली (Chakli)</h3><p>कुरकुरी और स्वादिष्ट चकली।</p><a class="small-link" href="https://wa.me/917889670104?text=Chakli%20ki%20jaankari%20dijiye" target="_blank" rel="noopener">जानकारी पूछें →</a></div></article>
-    <article class="product-card"><div class="product-art">🫓</div><div class="product-info"><h3>पापड़ (Papad)</h3><p>पापड़ की उपलब्धता के लिए संपर्क करें।</p><a class="small-link" href="#contact">जानकारी पूछें →</a></div></article>
-    <article class="product-card"><div class="product-art">🥜</div><div class="product-info"><h3>मिक्सचर (Mixture)</h3><p>मज़ेदार नमकीन मिक्सचर।</p><a class="small-link" href="#contact">जानकारी पूछें →</a></div></article>
-    <article class="product-card"><div class="product-art">🥣</div><div class="product-info"><h3>ड्राई फ्रूट्स नमकीन</h3><p>ड्राई फ्रूट्स नमकीन की जानकारी लें।</p><a class="small-link" href="#contact">जानकारी पूछें →</a></div></article>
-    <article class="product-card"><div class="product-art">🟡</div><div class="product-info"><h3>मूंग दाल</h3><p>कुरकुरी मूंग दाल नमकीन।</p><a class="small-link" href="#contact">जानकारी पूछें →</a></div></article>
-    <article class="product-card"><div class="product-art">🥢</div><div class="product-info"><h3>सोया स्टिक्स</h3><p>सोया स्टिक्स की उपलब्धता पूछें।</p><a class="small-link" href="#contact">जानकारी पूछें →</a></div></article>
-    <article class="product-card"><div class="product-art">🍜</div><div class="product-info"><h3>भुजिया (Bhujia)</h3><p>चटपटी भुजिया नमकीन।</p><a class="small-link" href="#contact">जानकारी पूछें →</a></div></article>
-    <article class="product-card"><div class="product-art">🍟</div><div class="product-info"><h3>चिप्स (Chips)</h3><p>चिप्स की उपलब्धता के लिए पूछें।</p><a class="small-link" href="#contact">जानकारी पूछें →</a></div></article>
-    <article class="product-card"><div class="product-art">🍟</div><div class="product-info"><h3>फ्रेंच फ्राइज</h3><p>फ्रेंच फ्राइज की जानकारी लें।</p><a class="small-link" href="#contact">जानकारी पूछें →</a></div></article>
-    <article class="product-card"><div class="product-art">🫘</div><div class="product-info"><h3>खसिया चना</h3><p>खसिया चना की उपलब्धता पूछें।</p><a class="small-link" href="#contact">जानकारी पूछें →</a></div></article>
-  </div>
+<section class="products" id="products">
+ <div class="section-heading"><div class="eyebrow">Our Range</div><h2>Products We Offer</h2><p>Explore the Gulabram's product range. Contact us for availability, pack sizes and pricing.</p></div>
+ <div class="product-grid">
+  <article class="product"><div class="photo"><img src="assets/product-01-chakli.jpg" alt="Chakli"></div><div class="product-info"><h3>Chakli</h3><p>A crisp, savoury traditional snack.</p><a href="https://wa.me/917889670104?text=Please%20share%20Chakli%20details">Enquire about this product →</a></div></article>
+  <article class="product"><div class="photo"><img src="assets/product-02-papad.jpg" alt="Papad"></div><div class="product-info"><h3>Papad</h3><p>A classic accompaniment for every meal.</p><a href="https://wa.me/917889670104?text=Please%20share%20Papad%20details">Enquire about this product →</a></div></article>
+  <article class="product"><div class="photo"><img src="assets/product-03-mixture.jpg" alt="Mixture"></div><div class="product-info"><h3>Mixture</h3><p>A savoury mix for snack-time enjoyment.</p><a href="https://wa.me/917889670104?text=Please%20share%20Mixture%20details">Enquire about this product →</a></div></article>
+  <article class="product"><div class="photo"><img src="assets/product-04-dry-fruit-namkeen.jpg" alt="Dry Fruit Namkeen"></div><div class="product-info"><h3>Dry Fruit Namkeen</h3><p>A rich and crunchy savoury selection.</p><a href="https://wa.me/917889670104?text=Please%20share%20Dry%20Fruit%20Namkeen%20details">Enquire about this product →</a></div></article>
+  <article class="product"><div class="photo"><img src="assets/product-05-moong-dal.jpg" alt="Moong Dal"></div><div class="product-info"><h3>Moong Dal</h3><p>A crunchy and flavourful snack.</p><a href="https://wa.me/917889670104?text=Please%20share%20Moong%20Dal%20details">Enquire about this product →</a></div></article>
+  <article class="product"><div class="photo"><img src="assets/product-06-soya-sticks.jpg" alt="Soya Sticks"></div><div class="product-info"><h3>Soya Sticks</h3><p>A crisp savoury snack option.</p><a href="https://wa.me/917889670104?text=Please%20share%20Soya%20Sticks%20details">Enquire about this product →</a></div></article>
+  <article class="product"><div class="photo"><img src="assets/product-07-bhujia.jpg" alt="Bhujia"></div><div class="product-info"><h3>Bhujia</h3><p>A much-loved Indian namkeen favourite.</p><a href="https://wa.me/917889670104?text=Please%20share%20Bhujia%20details">Enquire about this product →</a></div></article>
+  <article class="product"><div class="photo"><img src="assets/product-08-chips.jpg" alt="Chips"></div><div class="product-info"><h3>Chips</h3><p>A light, crisp snack for any time.</p><a href="https://wa.me/917889670104?text=Please%20share%20Chips%20details">Enquire about this product →</a></div></article>
+  <article class="product"><div class="photo"><img src="assets/product-09-french-fries.jpg" alt="French Fries"></div><div class="product-info"><h3>French Fries</h3><p>A familiar favourite with a savoury crunch.</p><a href="https://wa.me/917889670104?text=Please%20share%20French%20Fries%20details">Enquire about this product →</a></div></article>
+  <article class="product"><div class="photo"><img src="assets/product-10-khasia-chana.jpg" alt="Khasia Chana"></div><div class="product-info"><h3>Khasia Chana</h3><p>A crunchy, savoury chana snack.</p><a href="https://wa.me/917889670104?text=Please%20share%20Khasia%20Chana%20details">Enquire about this product →</a></div></article>
+ </div>
 </section>
-<section class="story" id="about">
-  <div class="section-head"><h2>हमारे बारे में</h2><p>आपके अपने स्नैक्स ब्रांड की एक छोटी-सी पहचान</p></div>
-  <div class="story-grid">
-    <div class="story-card"><div class="visual-placeholder"><div><span>👨‍🍳</span>हमारी टीम और मालिक</div></div><h3 style="margin-top:18px">हमारी पहचान</h3><p><strong>gulabram's</strong>, <strong>M/S MAA SONMER SAVORY SNACKS ENTERPRISES</strong> का ब्रांड है। हमारा प्रयास है कि ग्राहकों तक स्वादिष्ट स्नैक्स पहुँचें।</p></div>
-    <div class="story-card"><div class="visual-placeholder"><div><span>🏭</span>हमारी उत्पादन इकाई</div></div><h3 style="margin-top:18px">हमारा कार्यस्थल</h3><p>हमारा व्यवसाय बिरहू, खूंटी, झारखंड से संचालित है। उत्पादों, उपलब्धता और ऑर्डर की जानकारी के लिए हमसे संपर्क करें।</p></div>
-  </div>
+<section class="about" id="about">
+ <div class="section-heading"><div class="eyebrow">The People Behind the Brand</div><h2>About Gulabram's</h2><p>A snack enterprise rooted in Birhu, Khunti, Jharkhand.</p></div>
+ <div class="about-grid">
+  <article class="panel"><h3>Our Business</h3><p><strong>Gulabram's</strong> is the snack brand of <strong>M/S Maa Sonmer Savory Snacks Enterprises</strong>. We bring together a range of savoury snacks and traditional favourites. For product details, availability and orders, please contact our team directly.</p></article>
+  <article class="panel owner"><img class="owner-photo" src="assets/proprietor-bindu-devi.jpg" alt="Bindu Devi, Proprietor"><div><div class="role">Proprietor</div><strong>Bindu Devi</strong><p>M/S Maa Sonmer Savory Snacks Enterprises</p></div></article>
+ </div>
+</section>
+<section class="profile" id="profile">
+ <div class="section-heading"><div class="eyebrow">Inside Our Enterprise</div><h2>Business Profile</h2><p>Our proprietor, workplace, production environment and business premises.</p></div>
+ <div class="profile-grid">
+  <figure class="profile-tile"><img src="assets/business-01-company-logo.jpg" alt="Maa Sonmer company identity"><figcaption>Company Identity</figcaption></figure>
+  <figure class="profile-tile"><img src="assets/business-02-brand-logo.jpg" alt="Gulabram brand logo"><figcaption>Gulabram Brand</figcaption></figure>
+  <figure class="profile-tile"><img src="assets/business-03-proprietor.jpg" alt="Proprietor Bindu Devi"><figcaption>Our Proprietor</figcaption></figure>
+  <figure class="profile-tile"><img src="assets/business-04-factory.jpg" alt="Factory premises"><figcaption>Factory Premises</figcaption></figure>
+  <figure class="profile-tile"><img src="assets/business-05-production-team.jpg" alt="Production team"><figcaption>Production Environment</figcaption></figure>
+  <figure class="profile-tile"><img src="assets/business-06-storage.jpg" alt="Product storage"><figcaption>Storage & Operations</figcaption></figure>
+  <figure class="profile-tile"><img src="assets/business-07-office.jpg" alt="Office premises"><figcaption>Office</figcaption></figure>
+  <figure class="profile-tile"><img src="assets/business-08-snack-range.jpg" alt="Snack range"><figcaption>Our Snack Range</figcaption></figure>
+ </div>
 </section>
 <section class="contact" id="contact">
-  <div class="section-head"><h2>हमसे संपर्क करें</h2><p>ऑर्डर, कीमत और उत्पादों की जानकारी के लिए संपर्क करें</p></div>
-  <div class="contact-card">
-    <strong>M/S MAA SONMER SAVORY SNACKS ENTERPRISES</strong><br>
-    VILL-BIRHU, DISTT-KHUNTI, JHARKHAND – 835210<br>
-    Mobile / WhatsApp: <a href="tel:+917889670104" style="color:#f0d98d;font-weight:800">7889670104</a>
-    <div class="social-links" aria-label="Social media links">
-      <a href="https://www.facebook.com/profile.php?id=61597769356227" target="_blank" rel="noopener">Facebook</a>
-      <a href="https://www.youtube.com/@Gulabrams" target="_blank" rel="noopener">YouTube</a>
-      <a href="https://maps.app.goo.gl/mjsyYsJEkSJPnHe3A?g_st=ac" target="_blank" rel="noopener">Google Maps</a>
-    </div>
-    <div class="contact-actions">
-      <a class="btn btn-gold" href="https://wa.me/917889670104?text=Namaste%20Gulabram%27s" target="_blank" rel="noopener">WhatsApp करें</a>
-      <a class="btn btn-outline" href="https://www.google.com/maps/search/?api=1&query=Birhu%2C+Khunti%2C+Jharkhand+835210" target="_blank" rel="noopener">Google Maps पर देखें</a>
-    </div>
-  </div>
+ <div class="section-heading"><div class="eyebrow">We Would Love to Hear from You</div><h2>Contact Us</h2><p>For product enquiries, pricing, availability and business communication.</p></div>
+ <div class="contact-box">
+  <h3>M/S Maa Sonmer Savory Snacks Enterprises</h3>
+  <p>Village Birhu, Near Model School, Khunti, Jharkhand – 835210</p>
+  <p>Phone: <a href="tel:+917889670104">7889670104</a> · WhatsApp: <a href="https://wa.me/917889670104">7889670104</a></p>
+  <div class="social"><a href="https://www.facebook.com/profile.php?id=61597769356227" target="_blank" rel="noopener">Facebook</a><a href="https://www.instagram.com/gulabrams_?gwpx=MXAzano0OTE2bTc4OA==" target="_blank" rel="noopener">Instagram</a><a href="https://www.youtube.com/@Gulabrams" target="_blank" rel="noopener">YouTube</a><a href="https://maps.app.goo.gl/mjsyYsJEkSJPnHe3A" target="_blank" rel="noopener">Google Maps</a></div>
+  <div class="contact-actions"><a class="button gold" href="https://wa.me/917889670104?text=Hello%20Gulabram%27s%2C%20I%20would%20like%20product%20information.">Message on WhatsApp</a><a class="button outline" href="https://maps.app.goo.gl/mjsyYsJEkSJPnHe3A" target="_blank" rel="noopener">Get Directions</a></div>
+ </div>
 </section>
 </main>
-<footer><div class="footer-brand">gulabram's</div>Premium Quality Snacks<br>
-<a href="https://www.facebook.com/profile.php?id=61597769356227" target="_blank" rel="noopener" style="color:#f0d98d;margin:0 8px">Facebook</a>
-<a href="https://www.youtube.com/@Gulabrams" target="_blank" rel="noopener" style="color:#f0d98d;margin:0 8px">YouTube</a>
-<a href="https://maps.app.goo.gl/mjsyYsJEkSJPnHe3A?g_st=ac" target="_blank" rel="noopener" style="color:#f0d98d;margin:0 8px">Google Maps</a><br>© <span id="year">2026</span> M/S MAA SONMER SAVORY SNACKS ENTERPRISES. All rights reserved.</footer>
-<a class="wa-float" href="https://wa.me/917889670104?text=Namaste%20Gulabram%27s" target="_blank" rel="noopener" aria-label="WhatsApp पर संपर्क करें">WhatsApp</a>
-</body>
-</html>
+<footer><strong>Gulabram's</strong>Premium Quality Snacks · Proprietor: Bindu Devi<br>© <span id="year"></span> M/S Maa Sonmer Savory Snacks Enterprises. All rights reserved.</footer>
+<a class="whatsapp" href="https://wa.me/917889670104?text=Hello%20Gulabram%27s" target="_blank" rel="noopener">WhatsApp Us</a>
+<script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+</body></html>
